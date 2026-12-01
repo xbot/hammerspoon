@@ -92,6 +92,7 @@ local applist = {
     { shortcut = 'M', appname = { 'Mail', 'Spark' } },
     { shortcut = 'N', appname = 'Notion' },
     { shortcut = 'O', appname = 'Obsidian' },
+    { shortcut = 'P', appname = 'Photos' },
     { shortcut = 'Q', appname = 'Activity Monitor' },
     { shortcut = 'V', appname = 'Neovide' },
     { shortcut = 'X', appname = 'XiaoHongShu' },
