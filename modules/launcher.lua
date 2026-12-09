@@ -69,7 +69,6 @@ end
 local applist = {
     -- { shortcut = '2', appname = 'Google Keep' },
     -- { shortcut = '3', appname = 'TablePlus' },
-    -- { shortcut = 'F', appname = 'Firefox' },
     -- { shortcut = 'P', appname = 'PhpStorm' },
     -- { shortcut = 'S', appname = 'Slack' },
     -- { shortcut = 'V', appname = 'Vivaldi' },
@@ -84,6 +83,7 @@ local applist = {
     { shortcut = 'C', appname = 'Comet' },
     { shortcut = 'D', appname = 'Discord' },
     { shortcut = 'E', appname = 'EuDic' },
+    { shortcut = 'F', appname = 'Firefox' },
     { shortcut = 'G', appname = 'Telegram' },
     { shortcut = 'I', appname = 'Anki' },
     { shortcut = 'J', appname = 'Safari' },
