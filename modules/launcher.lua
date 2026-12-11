@@ -80,7 +80,6 @@ local applist = {
     { shortcut = '5', appname = 'Gemini' },
     { shortcut = '6', appname = 'Kimi' },
     { shortcut = 'A', appname = 'Arc' },
-    { shortcut = 'C', appname = 'Comet' },
     { shortcut = 'D', appname = 'Discord' },
     { shortcut = 'E', appname = 'EuDic' },
     { shortcut = 'F', appname = 'Firefox' },
